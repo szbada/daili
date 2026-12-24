@@ -1,86 +1,86 @@
 # Clash Verge 规则覆盖（Merge）
 # 用法：Clash Verge 里先导入你的订阅 profile，再把本文件加为 Merge 覆盖叠加到订阅上。
 # 本文件网址：https://raw.githubusercontent.com/szbada/daili/main/clash-verge/merge.yaml
-# 规则集来源：Loyalsoldier/clash-rules（29,868 星，GPL-3.0），直接引用原作者网址，自动跟随更新。
+# 规则集来源：Loyalsoldier/clash-rules（29,868 星，GPL-3.0），每天自动镜像到本仓库 mirror 分支，配置引用镜像网址，原作者删库也不受影响。
 # 自己的规则改 clash-verge/custom-direct.yaml / custom-proxy.yaml / custom-reject.yaml，优先级最高。
 
 rule-providers:
   reject:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/reject.txt"
     path: ./ruleset/reject.yaml
     interval: 86400
   icloud:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/icloud.txt"
     path: ./ruleset/icloud.yaml
     interval: 86400
   apple:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/apple.txt"
     path: ./ruleset/apple.yaml
     interval: 86400
   google:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/google.txt"
     path: ./ruleset/google.yaml
     interval: 86400
   proxy:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/proxy.txt"
     path: ./ruleset/proxy.yaml
     interval: 86400
   direct:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/direct.txt"
     path: ./ruleset/direct.yaml
     interval: 86400
   private:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/private.txt"
     path: ./ruleset/private.yaml
     interval: 86400
   gfw:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/gfw.txt"
     path: ./ruleset/gfw.yaml
     interval: 86400
   tld-not-cn:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/tld-not-cn.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/tld-not-cn.txt"
     path: ./ruleset/tld-not-cn.yaml
     interval: 86400
   telegramcidr:
     type: http
     behavior: ipcidr
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/telegramcidr.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/telegramcidr.txt"
     path: ./ruleset/telegramcidr.yaml
     interval: 86400
   cncidr:
     type: http
     behavior: ipcidr
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/cncidr.txt"
     path: ./ruleset/cncidr.yaml
     interval: 86400
   lancidr:
     type: http
     behavior: ipcidr
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/lancidr.txt"
     path: ./ruleset/lancidr.yaml
     interval: 86400
   applications:
     type: http
     behavior: classical
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt"
+    url: "https://raw.githubusercontent.com/szbada/daili/mirror/clash/applications.txt"
     path: ./ruleset/applications.yaml
     interval: 86400
   custom-direct:
