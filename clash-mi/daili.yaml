@@ -14,8 +14,11 @@ ipv6: true
 proxy-providers:
   订阅节点:
     type: http
-    url: https://在此填你的Clash订阅链接
+    url: "https://在此填你的Clash订阅链接"
     interval: 3600
+    header:
+      User-Agent:
+      - ClashMeta/1.19.0
     path: ./providers/subscription.yaml
     health-check:
       enable: true
