@@ -37,3 +37,13 @@
 | 来源 | 方式 | 日期 |
 | --- | --- | --- |
 | [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core) | 收藏原版发布页（见上「软件下载」） | 2026-12-24 |
+
+### iOS 上的 Clash（2026-12-24 查）
+
+iOS 没有官方 Clash / Clash Verge，能用 Clash 订阅的客户端：
+
+- **Clash Mi**（免费，开发者 Supernova Nebula LLC）：mihomo 内核、直接运行 YAML 配置，体验最接近桌面 Clash Verge，首选。
+- **Stash**（付费约 5.99 美元，开发者 Stash Networks Limited）：完整适配 Clash 配置，老牌稳定。
+- **Karing**（免费，开发者 Supernova Nebula LLC）：sing-box 内核，兼容 Clash 等多种订阅格式。
+
+以上均不在中国大陆区 App Store 上架，需用其他地区 Apple 账户下载；认准开发者名称防仿冒。
