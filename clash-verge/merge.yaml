@@ -86,35 +86,35 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Netflix.yaml
     path: ./ruleset/netflix.yaml
     interval: 86400
   hbo:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/HBO.yaml
     path: ./ruleset/hbo.yaml
     interval: 86400
   disney:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Disney.yaml
     path: ./ruleset/disney.yaml
     interval: 86400
   youtube:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/YouTube.yaml
     path: ./ruleset/youtube.yaml
     interval: 86400
   bahamut:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bahamut/Bahamut_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Bahamut.yaml
     path: ./ruleset/bahamut.yaml
     interval: 86400
   bilibili:
@@ -135,235 +135,235 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/OpenAI.yaml
     path: ./ruleset/ai.yaml
     interval: 86400
   telegram-svc:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Telegram.yaml
     path: ./ruleset/telegram-svc.yaml
     interval: 86400
   crypto:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Crypto/Crypto_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Crypto.yaml
     path: ./ruleset/crypto.yaml
     interval: 86400
   steam:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Steam.yaml
     path: ./ruleset/steam.yaml
     interval: 86400
   epic:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Epic.yaml
     path: ./ruleset/epic.yaml
     interval: 86400
   xbox:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Xbox/Xbox_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Xbox.yaml
     path: ./ruleset/xbox.yaml
     interval: 86400
   playstation:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PlayStation/PlayStation_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/PlayStation.yaml
     path: ./ruleset/playstation.yaml
     interval: 86400
   microsoft:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Microsoft.yaml
     path: ./ruleset/microsoft.yaml
     interval: 86400
   scholar:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Scholar/Scholar_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Scholar.yaml
     path: ./ruleset/scholar.yaml
     interval: 86400
   apple-svc:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Apple.yaml
     path: ./ruleset/apple-svc.yaml
     interval: 86400
   google-svc:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/Google.yaml
     path: ./ruleset/google-svc.yaml
     interval: 86400
   tiktok:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok_No_Resolve.yaml
+    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash-service/TikTok.yaml
     path: ./ruleset/tiktok.yaml
     interval: 86400
 proxy-groups:
 - name: Proxies
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Proxy.png
   proxies:
   - DIRECT
   include-all: true
 - name: Netflix
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Netflix.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: HBO
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/HBO_Max.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: DisneyPlus
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Disney+.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Disney+.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: YouTube
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/YouTube.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Bahamut
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bahamut.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Bahamut.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Bilibili
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/bilibili.png
   proxies:
   - 🎯Direct
   - Proxies
   include-all: true
 - name: MyTVSuper
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/myTV_SUPER.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/myTV_SUPER.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: AI
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/ChatGPT.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Telegram
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Telegram.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Crypto
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cryptocurrency.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Cryptocurrency.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Steam
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Steam.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Steam.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Epic
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Epic_Games.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Epic_Games.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Xbox
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Xbox.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Xbox.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: PlayStation
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/PlayStation.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/PlayStation.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Microsoft
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Microsoft.png
   proxies:
   - 🎯Direct
   - Proxies
   include-all: true
 - name: Scholar
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Scholar.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Scholar.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Apple
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Apple.png
   proxies:
   - 🎯Direct
   - Proxies
   include-all: true
 - name: Google
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Google.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: Tiktok
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/TikTok.png
   proxies:
   - Proxies
   - 🎯Direct
   include-all: true
 - name: 🎯Direct
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Direct.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Direct.png
   proxies:
   - DIRECT
   - Proxies
 - name: ✈️Final
   type: select
-  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png
+  icon: https://raw.githubusercontent.com/szbada/daili/mirror/icons/Final.png
   proxies:
   - Proxies
   - 🎯Direct
