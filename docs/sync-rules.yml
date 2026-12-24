@@ -1,0 +1,46 @@
+name: 同步上游规则镜像
+
+# 每天把上游规则文件镜像到 mirror 分支（孤儿分支，强制推送，不累积历史）。
+# 原作者删库后，配置改指 mirror 分支即可继续用最后一份镜像。
+on:
+  schedule:
+    - cron: "17 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 下载上游规则
+        run: |
+          set -e
+          mkdir -p mirror/clash mirror/quantumult-x mirror/shadowrocket
+          LOYAL=https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release
+          for f in reject icloud apple google proxy direct private gfw tld-not-cn telegramcidr cncidr lancidr applications; do
+            curl -fsSL "$LOYAL/$f.txt" -o "mirror/clash/$f.txt"
+          done
+          BM7=https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule
+          for f in China Global Proxy Direct Lan Advertising; do
+            curl -fsSL "$BM7/QuantumultX/$f/$f.list" -o "mirror/quantumult-x/$f.list"
+          done
+          for f in China Global Proxy Direct Lan Advertising; do
+            curl -fsSL "$BM7/Shadowrocket/$f/$f.list" -o "mirror/shadowrocket/$f.list"
+          done
+          date -u +"镜像时间 %Y-%m-%d %H:%M UTC" > mirror/SYNCED.txt
+          cat >> mirror/SYNCED.txt <<'EOF'
+          来源：
+          - Loyalsoldier/clash-rules (GPL-3.0) https://github.com/Loyalsoldier/clash-rules
+          - blackmatrix7/ios_rule_script (GPL-2.0) https://github.com/blackmatrix7/ios_rule_script
+          EOF
+      - name: 推送到 mirror 分支
+        run: |
+          cd mirror
+          git init -b mirror
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "同步上游规则镜像 $(date -u +%F)"
+          git push --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" mirror
