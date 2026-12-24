@@ -25,8 +25,9 @@ proxy-providers:
       url: https://www.gstatic.com/generate_204
       interval: 300
 proxy-groups:
-- name: 节点选择
+- name: Proxies
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png
   proxies:
   - 自动选择
   - DIRECT
@@ -34,58 +35,176 @@ proxy-groups:
   - 订阅节点
 - name: 自动选择
   type: url-test
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   use:
   - 订阅节点
-- name: 全球加速
+- name: Netflix
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png
   proxies:
-  - 节点选择
-  - 自动选择
-  - DIRECT
+  - Proxies
+  - 🎯Direct
   use:
   - 订阅节点
-- name: 国内直连
+- name: HBO
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HBO_Max.png
   proxies:
-  - DIRECT
-  - 节点选择
+  - Proxies
+  - 🎯Direct
   use:
   - 订阅节点
-- name: 苹果服务
+- name: DisneyPlus
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Disney+.png
   proxies:
-  - DIRECT
-  - 节点选择
+  - Proxies
+  - 🎯Direct
   use:
   - 订阅节点
-- name: 谷歌服务
+- name: YouTube
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
   proxies:
-  - 节点选择
-  - DIRECT
+  - Proxies
+  - 🎯Direct
   use:
   - 订阅节点
-- name: 电报消息
+- name: Bahamut
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bahamut.png
   proxies:
-  - 节点选择
-  - DIRECT
+  - Proxies
+  - 🎯Direct
   use:
   - 订阅节点
-- name: 广告拦截
+- name: Bilibili
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png
   proxies:
-  - REJECT
-  - DIRECT
-- name: 漏网之鱼
+  - 🎯Direct
+  - Proxies
+  use:
+  - 订阅节点
+- name: MyTVSuper
   type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/myTV_SUPER.png
   proxies:
-  - 节点选择
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: AI
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Telegram
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Crypto
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cryptocurrency.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Steam
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Steam.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Epic
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Epic_Games.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Xbox
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Xbox.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: PlayStation
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/PlayStation.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Microsoft
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png
+  proxies:
+  - 🎯Direct
+  - Proxies
+  use:
+  - 订阅节点
+- name: Scholar
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Scholar.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Apple
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
+  proxies:
+  - 🎯Direct
+  - Proxies
+  use:
+  - 订阅节点
+- name: Google
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: Tiktok
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
+  proxies:
+  - Proxies
+  - 🎯Direct
+  use:
+  - 订阅节点
+- name: 🎯Direct
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Direct.png
+  proxies:
   - DIRECT
-  - 自动选择
+  - Proxies
+- name: ✈️Final
+  type: select
+  icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png
+  proxies:
+  - Proxies
+  - 🎯Direct
   use:
   - 订阅节点
 rule-providers:
@@ -94,24 +213,6 @@ rule-providers:
     behavior: domain
     url: https://raw.githubusercontent.com/szbada/daili/mirror/clash/reject.txt
     path: ./ruleset/reject.yaml
-    interval: 86400
-  icloud:
-    type: http
-    behavior: domain
-    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash/icloud.txt
-    path: ./ruleset/icloud.yaml
-    interval: 86400
-  apple:
-    type: http
-    behavior: domain
-    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash/apple.txt
-    path: ./ruleset/apple.yaml
-    interval: 86400
-  google:
-    type: http
-    behavior: domain
-    url: https://raw.githubusercontent.com/szbada/daili/mirror/clash/google.txt
-    path: ./ruleset/google.yaml
     interval: 86400
   proxy:
     type: http
@@ -185,21 +286,174 @@ rule-providers:
     url: https://raw.githubusercontent.com/szbada/daili/main/clash-verge/custom-reject.yaml
     path: ./ruleset/custom-reject.yaml
     interval: 3600
+  netflix:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_No_Resolve.yaml
+    path: ./ruleset/netflix.yaml
+    interval: 86400
+  hbo:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO_No_Resolve.yaml
+    path: ./ruleset/hbo.yaml
+    interval: 86400
+  disney:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney_No_Resolve.yaml
+    path: ./ruleset/disney.yaml
+    interval: 86400
+  youtube:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube_No_Resolve.yaml
+    path: ./ruleset/youtube.yaml
+    interval: 86400
+  bahamut:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bahamut/Bahamut_No_Resolve.yaml
+    path: ./ruleset/bahamut.yaml
+    interval: 86400
+  bilibili:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/szbada/daili/main/clash-mi/rules/bilibili.yaml
+    path: ./ruleset/bilibili.yaml
+    interval: 86400
+  mytvsuper:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/szbada/daili/main/clash-mi/rules/mytvsuper.yaml
+    path: ./ruleset/mytvsuper.yaml
+    interval: 86400
+  ai:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI_No_Resolve.yaml
+    path: ./ruleset/ai.yaml
+    interval: 86400
+  telegram-svc:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram_No_Resolve.yaml
+    path: ./ruleset/telegram-svc.yaml
+    interval: 86400
+  crypto:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Crypto/Crypto_No_Resolve.yaml
+    path: ./ruleset/crypto.yaml
+    interval: 86400
+  steam:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam_No_Resolve.yaml
+    path: ./ruleset/steam.yaml
+    interval: 86400
+  epic:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic_No_Resolve.yaml
+    path: ./ruleset/epic.yaml
+    interval: 86400
+  xbox:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Xbox/Xbox_No_Resolve.yaml
+    path: ./ruleset/xbox.yaml
+    interval: 86400
+  playstation:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PlayStation/PlayStation_No_Resolve.yaml
+    path: ./ruleset/playstation.yaml
+    interval: 86400
+  microsoft:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft_No_Resolve.yaml
+    path: ./ruleset/microsoft.yaml
+    interval: 86400
+  scholar:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Scholar/Scholar_No_Resolve.yaml
+    path: ./ruleset/scholar.yaml
+    interval: 86400
+  apple-svc:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_No_Resolve.yaml
+    path: ./ruleset/apple-svc.yaml
+    interval: 86400
+  google-svc:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google_No_Resolve.yaml
+    path: ./ruleset/google-svc.yaml
+    interval: 86400
+  tiktok:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok_No_Resolve.yaml
+    path: ./ruleset/tiktok.yaml
+    interval: 86400
 rules:
-- RULE-SET,custom-reject,广告拦截
+- RULE-SET,custom-reject,REJECT
 - RULE-SET,custom-direct,DIRECT
-- RULE-SET,custom-proxy,节点选择
+- RULE-SET,custom-proxy,Proxies
 - RULE-SET,applications,DIRECT
 - RULE-SET,private,DIRECT
-- RULE-SET,reject,广告拦截
-- RULE-SET,icloud,苹果服务
-- RULE-SET,apple,苹果服务
-- RULE-SET,google,谷歌服务
-- RULE-SET,proxy,全球加速
-- RULE-SET,direct,国内直连
+- RULE-SET,reject,REJECT
+- DOMAIN-SUFFIX,claude.ai,AI
+- DOMAIN-SUFFIX,anthropic.com,AI
+- DOMAIN-SUFFIX,gemini.google.com,AI
+- DOMAIN-SUFFIX,perplexity.ai,AI
+- RULE-SET,netflix,Netflix
+- RULE-SET,hbo,HBO
+- RULE-SET,disney,DisneyPlus
+- RULE-SET,youtube,YouTube
+- RULE-SET,bahamut,Bahamut
+- RULE-SET,bilibili,Bilibili
+- RULE-SET,mytvsuper,MyTVSuper
+- RULE-SET,ai,AI
+- RULE-SET,telegram-svc,Telegram
+- RULE-SET,crypto,Crypto
+- RULE-SET,steam,Steam
+- RULE-SET,epic,Epic
+- RULE-SET,xbox,Xbox
+- RULE-SET,playstation,PlayStation
+- RULE-SET,microsoft,Microsoft
+- RULE-SET,scholar,Scholar
+- RULE-SET,apple-svc,Apple
+- RULE-SET,google-svc,Google
+- RULE-SET,tiktok,Tiktok
+- RULE-SET,proxy,Proxies
+- RULE-SET,direct,🎯Direct
 - RULE-SET,lancidr,DIRECT,no-resolve
-- RULE-SET,cncidr,国内直连,no-resolve
-- RULE-SET,telegramcidr,电报消息,no-resolve
+- RULE-SET,cncidr,🎯Direct,no-resolve
+- RULE-SET,telegramcidr,Telegram,no-resolve
 - GEOIP,LAN,DIRECT,no-resolve
-- GEOIP,CN,国内直连,no-resolve
-- MATCH,漏网之鱼
+- GEOIP,CN,🎯Direct,no-resolve
+- MATCH,✈️Final

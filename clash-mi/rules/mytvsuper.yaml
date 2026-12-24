@@ -1,0 +1,5 @@
+# myTV SUPER 分流规则（自维护）
+payload:
+  - DOMAIN-SUFFIX,mytvsuper.com
+  - DOMAIN-SUFFIX,mytv.com.hk
+  - DOMAIN-KEYWORD,mytvsuper
