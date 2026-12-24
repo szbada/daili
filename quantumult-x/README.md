@@ -1,6 +1,6 @@
 # Quantumult X
 
-分流规则来源：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)（28,790 星，GPL-2.0），配置直接引用原作者网址，自动跟随更新。
+分流规则来源：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)（28,790 星，GPL-2.0），每天自动镜像到本仓库 mirror 分支，配置引用镜像网址，原作者删库也不受影响。
 
 ## 用法
 
