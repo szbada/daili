@@ -17,7 +17,7 @@ jobs:
       - name: 下载上游规则
         run: |
           set -e
-          mkdir -p mirror/clash mirror/quantumult-x mirror/shadowrocket
+          mkdir -p mirror/clash mirror/quantumult-x mirror/shadowrocket mirror/clash-service mirror/icons
           LOYAL=https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release
           for f in reject icloud apple google proxy direct private gfw tld-not-cn telegramcidr cncidr lancidr applications; do
             curl -fsSL "$LOYAL/$f.txt" -o "mirror/clash/$f.txt"
@@ -29,11 +29,19 @@ jobs:
           for f in China Global Proxy Direct Lan Advertising; do
             curl -fsSL "$BM7/Shadowrocket/$f/$f.list" -o "mirror/shadowrocket/$f.list"
           done
+          for f in Netflix HBO Disney YouTube Bahamut OpenAI Telegram Crypto Steam Epic Xbox PlayStation Microsoft Scholar Apple Google TikTok; do
+            curl -fsSL "$BM7/Clash/$f/${f}_No_Resolve.yaml" -o "mirror/clash-service/$f.yaml"
+          done
+          QURE=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color
+          for f in Proxy Netflix HBO_Max "Disney+" YouTube Bahamut bilibili myTV_SUPER ChatGPT Telegram Cryptocurrency Steam Epic_Games Xbox PlayStation Microsoft Scholar Apple Google TikTok Direct Final; do
+            curl -fsSL "$QURE/$f.png" -o "mirror/icons/$f.png"
+          done
           date -u +"镜像时间 %Y-%m-%d %H:%M UTC" > mirror/SYNCED.txt
           cat >> mirror/SYNCED.txt <<'EOF'
           来源：
           - Loyalsoldier/clash-rules (GPL-3.0) https://github.com/Loyalsoldier/clash-rules
           - blackmatrix7/ios_rule_script (GPL-2.0) https://github.com/blackmatrix7/ios_rule_script
+          - Koolson/Qure 图标 https://github.com/Koolson/Qure
           EOF
       - name: 推送到 mirror 分支
         run: |
