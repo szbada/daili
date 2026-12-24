@@ -1,0 +1,5 @@
+# 我的规则（Shadowrocket）
+# 在这里加你自己的规则，改完提交，App 更新配置时生效。本文件默认走 DIRECT；
+# 想走代理的域名单独写一行并在末尾加策略，如：DOMAIN-SUFFIX,example.com,节点选择
+# 格式：DOMAIN-SUFFIX,域名 / DOMAIN,完整域名 / DOMAIN-KEYWORD,关键词 / IP-CIDR,网段
+DOMAIN-SUFFIX,example.com

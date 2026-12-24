@@ -1,0 +1,6 @@
+# 我的直连规则（Clash Verge）
+# 在这里加你自己的规则，改完提交，Clash Verge 下次更新规则集时生效（间隔 1 小时，也可手动更新）。
+# 格式：DOMAIN-SUFFIX,域名 / DOMAIN,完整域名 / DOMAIN-KEYWORD,关键词 / IP-CIDR,网段
+payload:
+  # - DOMAIN-SUFFIX,example.cn
+  - DOMAIN-SUFFIX,example.com

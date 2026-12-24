@@ -1,0 +1,8 @@
+# 我的规则（Quantumult X）
+# 在这里加你自己的规则，改完提交，App 下次更新时生效。
+# 格式：host-suffix, 域名, 策略（direct / reject / 节点选择 / 国内直连 / 全球加速）
+# 示例（去掉行首 # 生效）：
+# host-suffix, example.com, direct
+# host-keyword, example, 节点选择
+# ip-cidr, 203.0.113.0/24, direct
+host-suffix, example.com, direct
