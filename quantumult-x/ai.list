@@ -4,7 +4,6 @@ host, browser-intake-datadoghq.com, 💻 Ai
 host, static.cloudflareinsights.com, 💻 Ai
 host-suffix, algolia.net, 💻 Ai
 host-suffix, auth0.com, 💻 Ai
-host-suffix, cloudflare.com, 💻 Ai
 host-suffix, arkoselabs.com, 💻 Ai
 host-suffix, statsigapi.net, 💻 Ai
 host-suffix, featuregates.org, 💻 Ai
@@ -13,10 +12,8 @@ host-suffix, intercom.io, 💻 Ai
 host-suffix, intercomcdn.com, 💻 Ai
 host-suffix, launchdarkly.com, 💻 Ai
 host-suffix, segment.io, 💻 Ai
-host-suffix, amazonaws.com, 💻 Ai
 host-suffix, wp.com, 💻 Ai
 host-suffix, sentry.io, 💻 Ai
-host-suffix, stripe.com, 💻 Ai
 host, cdn.usefathom.com, 💻 Ai
 host-suffix, anthropic.com, 💻 Ai
 host-suffix, claude.ai, 💻 Ai
@@ -36,11 +33,8 @@ host-suffix, colab.google.com, 💻 Ai
 host-suffix, colab.research.google.com, 💻 Ai
 host-suffix, developerprofiles.google.com, 💻 Ai
 host-suffix, googleusercontent.com, 💻 Ai
-host-suffix, googleapis.com, 💻 Ai
-host-suffix, proactivebackend-pa.googleapis.com, 💻 Ai
 host-suffix, grazie.ai, 💻 Ai
 host-suffix, meta.ai, 💻 Ai
-host-suffix, meta.com, 💻 Ai
 host, api.msn.com, 💻 Ai
 host, assets.msn.com, 💻 Ai
 host, copilot.microsoft.com, 💻 Ai
@@ -79,7 +73,4 @@ host-suffix, x.ai, 💻 Ai
 host-suffix, grok.com, 💻 Ai
 host-suffix, bard.google.com, 💻 Ai
 host-suffix, aistudio.google.com, 💻 Ai
-host-keyword, -pa.googleapis.com, 💻 Ai
-host, oauthaccountmanager.googleapis.com, 💻 Ai
 host-suffix, muse.ai, 💻 Ai
-host-suffix, ai.meta.com, 💻 Ai
